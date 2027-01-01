@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roshan Nath &amp; Damayanti Nath | Wedding Invitation</title>
+  <meta name="description" content="With love and blessings, you are invited to celebrate the wedding of Roshan Nath and Damayanti Nath.">
+  <meta property="og:title" content="Roshan Nath &amp; Damayanti Nath | Wedding Invitation">
+  <meta property="og:description" content="With love and blessings, you are invited to celebrate the wedding of Roshan Nath and Damayanti Nath.">
+  <meta property="og:image" content="damayanti.jpeg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lato:wght@300;400;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-wedding-date="2027-02-09T18:15:00.000Z">
+  <div class="envelope-screen" id="envelopeScreen" role="dialog" aria-label="Wedding invitation">
+    <div class="envelope-wrap">
+      <div class="envelope-flourish" aria-hidden="true">❧</div>
+      <div class="envelope" role="button" tabindex="0" aria-label="Open wedding invitation">
+        <div class="envelope-flap"></div>
+        <div class="seal"><span>R</span><span>&amp;</span><span>D</span></div>
+        <div class="invitation-note">
+          <div class="envelope-portraits" aria-label="Roshan Nath and Damayanti Nath">
+            <figure class="envelope-bride"><img src="damayanti.jpeg" alt="Damayanti Nath"></figure>
+            <div class="envelope-monogram">R <span>&amp;</span> D</div>
+            <figure class="envelope-groom"><img src="roshannath.jpeg" alt="Roshan Nath"></figure>
+          </div>
+          <p class="warm-invitation" data-i18n="warmInvitation">You Are Warmly Invited!</p>
+          <p class="envelope-salutation" data-i18n="envelopeNepali">तपाईंका लागि एउटा विशेष निमन्त्रणा</p>
+          <p data-i18n="envelopeEnglish">A Special Invitation For You</p>
+          <button class="open-button" id="openInvitation" type="button" data-i18n="open">Open Invitation</button>
+          <small data-i18n="tap">Tap to open</small>
+        </div>
+      </div>
+      <button class="touch-envelope-hint" id="touchEnvelopeHint" type="button" aria-label="Touch anywhere on the envelope to open">
+        <span class="touch-finger" aria-hidden="true">☝</span>
+        <span class="touch-copy">
+          <strong data-i18n="touchEnvelope">Touch the Envelope</strong>
+          <small data-i18n="touchAnywhere">Tap anywhere to open</small>
+        </span>
+      </button>
+      <button class="skip-envelope" id="skipEnvelope" type="button" data-i18n="skipEnvelope">Skip animation</button>
+    </div>
+  </div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle music" hidden>♫</button>
+
+  <header class="nav-shell" id="top">
+    <a class="nav-brand" href="#top" aria-label="Go to top">R <span>&amp;</span> D</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#invitation" data-i18n="navInvitation">Invitation</a>
+      <a href="#couple" data-i18n="navCouple">Couple</a>
+      <a href="#story" data-i18n="navStory">Our Story</a>
+      <a href="#events" data-i18n="navEvents">Events</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#rsvp" data-i18n="navRsvp">RSVP</a>
+    </nav>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Change language">EN</button>
+  </header>
+
+  <main id="mainContent">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="ganesh">॥ श्री गणेशाय नमः ॥</p>
+        <p class="eyebrow" data-i18n="cordially">YOU ARE CORDIALLY INVITED</p>
+        <p class="hero-subtitle" data-i18n="celebration">THE WEDDING CELEBRATION OF</p>
+        <h1 id="heroTitle"><span>Roshan Nath</span><em>&amp;</em><span>Damayanti Nath</span></h1>
+        <p class="tagline" data-i18n="tagline">Two Hearts, One Journey, Forever Together.</p>
+        <div class="hero-meta">
+          <div><small data-i18n="date">Wedding Date</small><strong>2083 / 10 / 27</strong></div>
+          <div><small data-i18n="venue">Venue</small><strong>Bhimdatta-4, Bhasi, Mahendranagar, Kanchanpur</strong></div>
+        </div>
+        <div class="countdown" id="heroCountdown" aria-label="Wedding countdown">
+          <div><strong data-countdown="days">—</strong><span data-i18n="days">DAYS</span></div>
+          <div><strong data-countdown="hours">—</strong><span data-i18n="hours">HOURS</span></div>
+          <div><strong data-countdown="minutes">—</strong><span data-i18n="minutes">MINUTES</span></div>
+          <div><strong data-countdown="seconds">—</strong><span data-i18n="seconds">SECONDS</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote" data-i18n="countdownMissing">The wedding date will be shared soon.</p>
+      </div>
+      <div class="hero-portraits">
+        <figure class="hero-bride">
+          <img src="damayanti.jpeg" alt="Damayanti Nath" fetchpriority="high">
+          <figcaption><small data-i18n="bride">THE BRIDE</small><strong>Damayanti Nath</strong></figcaption>
+        </figure>
+        <figure class="hero-groom">
+          <img src="roshannath.jpeg" alt="Roshan Nath" fetchpriority="high">
+          <figcaption><small data-i18n="groom">THE GROOM</small><strong>Roshan Nath</strong></figcaption>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#invitation" aria-label="Scroll to invitation"><span></span></a>
+    </section>
+
+    <section class="invitation section" id="invitation">
+      <div class="section-heading"><p class="overline" data-i18n="invitationOverline">A blessing &amp; an invitation</p><h2 data-i18n="invitationTitle">शुभ विवाह</h2></div>
+      <article class="invitation-card">
+        <div class="corner corner-tl" aria-hidden="true"></div><div class="corner corner-br" aria-hidden="true"></div>
+        <p class="invitation-gana">॥ श्री गणेशाय नमः ॥</p>
+        <div class="invitation-nepali" data-language="ne">
+          <p>ईश्वरको असीम कृपा तथा माता-पिताको शुभाशीर्वादले<br>हाम्रा सुपुत्र श्री रोशन नाथ तथा सुपुत्री सुश्री दमयन्ती नाथको</p>
+          <p>शुभविवाह समारोहमा यहाँलाई सपरिवार उपस्थित भई<br>नवदम्पतीलाई आशीर्वाद प्रदान गरिदिनुहुन<br>हार्दिक निमन्त्रणा गर्दछौँ।</p>
+          <p>यस पावन अवसरमा यहाँको अमूल्य उपस्थिति, स्नेह र शुभाशीर्वादले नवदम्पतीको जीवनयात्रा सुखमय तथा मंगलमय बन्नेछ भन्ने विश्वास लिएका छौँ।</p>
+          <p class="family-line">सादर निमन्त्रक:<br><strong>श्री शंकर नाथ तथा श्रीमती पार्वती नाथको परिवार</strong></p>
+          <p class="family-list">जेठा दाइ: हर्कुश नाथ<br>काका–काकी: महेश नाथ–गोमती नाथ, वीरेन्द्र नाथ–कमला नाथ<br>फुपू तथा भिनाजुहरू: रूपा गिरी–ललित गिरी, नीलम नाथ–हरेन्द्र नाथ, करिना नाथ–सुनील नाथ</p>
+        </div>
+        <div class="invitation-english" data-language="en" hidden>
+          <p>With the blessings of our families, we cordially invite you to celebrate the wedding of Roshan Nath and Damayanti Nath.</p>
+          <p>Your gracious presence and blessings will make this beautiful occasion even more memorable.</p>
+          <p class="family-line">Warm regards,<br><strong>The family of Shankar Nath and Parvati Nath</strong></p>
+          <p class="family-list">Elder brother: Harkush Nath<br>Uncles and aunts: Mahesh Nath–Gomati Nath, Birendra Nath–Kamla Nath<br>Paternal aunts and their husbands: Rupa Giri–Lalit Giri, Neelam Nath–Harendra Nath, Karina Nath–Sunil Nath</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="couple section" id="couple">
+      <div class="section-heading"><p class="overline" data-i18n="coupleOverline">Two souls, one promise</p><h2 data-i18n="coupleTitle">The Couple</h2></div>
+      <div class="couple-grid">
+        <article class="profile profile-bride">
+          <div class="portrait-frame"><img src="damayanti.jpeg" alt="Damayanti Nath" loading="lazy"></div>
+          <p class="profile-role" data-i18n="bride">THE BRIDE</p><h3>Damayanti Nath</h3>
+          <p data-i18n="bridePlaceholder">A graceful introduction is waiting to be shared.</p>
+        </article>
+        <div class="couple-heart" aria-hidden="true">♥</div>
+        <article class="profile profile-groom">
+          <div class="portrait-frame"><img src="roshannath.jpeg" alt="Roshan Nath" loading="lazy"></div>
+          <p class="profile-role" data-i18n="groom">THE GROOM</p><h3>Roshan Nath</h3>
+          <p data-i18n="groomPlaceholder">A heartfelt introduction is waiting to be shared.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-heading"><p class="overline" data-i18n="storyOverline">Every love story is beautiful</p><h2 data-i18n="storyTitle">Our Story</h2></div>
+      <div class="timeline">
+        <article><time>01</time><div><h3 data-i18n="story1Title">First Meeting</h3><p data-i18n="storyPlaceholder">A memorable detail can be added here.</p></div></article>
+        <article><time>02</time><div><h3 data-i18n="story2Title">A Beautiful Friendship</h3><p data-i18n="storyPlaceholder">A memorable detail can be added here.</p></div></article>
+        <article><time>03</time><div><h3 data-i18n="story3Title">Engagement</h3><p data-i18n="storyPlaceholder">A memorable detail can be added here.</p></div></article>
+        <article><time>04</time><div><h3 data-i18n="story4Title">Wedding Day</h3><p data-i18n="storyPlaceholder">The beginning of forever.</p></div></article>
+      </div>
+    </section>
+
+    <section class="calendar-section section" id="calendar">
+      <div class="calendar-card">
+        <div><p class="overline" data-i18n="saveDate">Save the date</p><h2>2083 / 10 / 27</h2></div>
+        <div class="calendar-details">
+          <div><small data-i18n="gregorian">Gregorian Date</small><strong id="gregorianDate">February 10, 2027</strong></div>
+          <div><small data-i18n="bsDate">Bikram Sambat</small><strong>2083 Magh 27</strong></div>
+          <div><small data-i18n="weekday">Weekday</small><strong id="weekday">Wednesday</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="astrology section" id="astrology">
+      <div class="section-heading"><p class="overline" data-i18n="astrologyOverline">Written in the stars</p><h2 data-i18n="astrologyTitle">Astrology &amp; Rashi</h2></div>
+      <div class="astrology-grid">
+        <article><p data-i18n="groom">THE GROOM</p><h3>Roshan Nath</h3><dl><div><dt data-i18n="rashi">Rashi</dt><dd data-i18n="pending">Pending confirmation</dd></div><div><dt data-i18n="nakshatra">Nakshatra</dt><dd data-i18n="pending">Pending confirmation</dd></div><div><dt data-i18n="gotra">Gotra</dt><dd data-i18n="pending">Pending confirmation</dd></div></dl></article>
+        <article><p data-i18n="bride">THE BRIDE</p><h3>Damayanti Nath</h3><dl><div><dt data-i18n="rashi">Rashi</dt><dd data-i18n="pending">Pending confirmation</dd></div><div><dt data-i18n="nakshatra">Nakshatra</dt><dd data-i18n="pending">Pending confirmation</dd></div><div><dt data-i18n="gotra">Gotra</dt><dd data-i18n="pending">Pending confirmation</dd></div></dl></article>
+      </div>
+    </section>
+
+    <section class="events section" id="events">
+      <div class="section-heading"><p class="overline" data-i18n="celebrations">The celebrations</p><h2 data-i18n="eventsTitle">Wedding Events</h2></div>
+      <div class="event-list" id="eventList">
+        <article class="event-item"><time><strong>27</strong><span>2083 Magh</span></time><div><p data-i18n="ceremony">Wedding Ceremony</p><h3>Bhimdatta-4, Bhasi, Mahendranagar, Kanchanpur</h3></div></article>
+        <article class="event-item"><time><strong>27</strong><span>2083 Magh</span></time><div><p data-i18n="reception">Reception</p><h3>Bhimdatta-4, Bhasi, Mahendranagar, Kanchanpur</h3></div></article>
+      </div>
+    </section>
+
+    <section class="venue section" id="venue">
+      <div class="venue-copy"><p class="overline" data-i18n="location">The location</p><h2 data-i18n="venueTitle">Wedding Venue</h2><p>Bhimdatta-4 / Bhasi, Mahendranagar, Kanchanpur, Nepal</p><a class="outline-button" id="directionsButton" href="https://www.google.com/maps/search/?api=1&query=Bhimdatta+4+Bhasi+Mahendranagar+Kanchanpur+Nepal" target="_blank" rel="noopener" data-i18n="directions">Get Directions</a></div>
+      <div class="map-placeholder"><iframe title="Wedding venue map" src="https://www.google.com/maps?q=Bhimdatta+4+Bhasi+Mahendranagar+Kanchanpur+Nepal&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-heading"><p class="overline" data-i18n="galleryOverline">Captured moments</p><h2 data-i18n="galleryTitle">Gallery</h2></div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-tall" type="button" data-full="damayanti.jpeg" data-caption="Damayanti Nath"><img src="damayanti.jpeg" alt="Damayanti Nath" loading="lazy"></button>
+        <button class="gallery-item" type="button" data-full="roshan.jpeg" data-caption="Roshan Nath"><img src="roshan.jpeg" alt="Roshan Nath" loading="lazy"></button>
+        <button class="gallery-item" type="button" data-full="roshannath.jpeg" data-caption="Roshan Nath"><img src="roshannath.jpeg" alt="Roshan Nath" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="rsvp section" id="rsvp">
+      <div class="section-heading"><p class="overline" data-i18n="rsvpOverline">Kindly respond</p><h2 data-i18n="rsvpTitle">RSVP</h2></div>
+      <form class="rsvp-form" id="rsvpForm" novalidate>
+        <div class="form-row"><label><span data-i18n="guestName">Guest name</span><input name="guestName" type="text" required autocomplete="name"></label><label><span data-i18n="phone">Phone number (optional)</span><input name="phone" type="tel" autocomplete="tel"></label></div>
+        <fieldset><legend data-i18n="attendance">Attendance status</legend><label><input type="radio" name="attendanceStatus" value="attending" required><span data-i18n="attending">खुशीका साथ उपस्थित हुनेछु।</span></label><label><input type="radio" name="attendanceStatus" value="unable"><span data-i18n="unable">उपस्थित हुन असमर्थ छु।</span></label><label><input type="radio" name="attendanceStatus" value="maybe"><span data-i18n="maybe">सम्भवतः उपस्थित हुनेछु।</span></label></fieldset>
+        <div class="form-row"><label><span data-i18n="guestCount">Number of attendees</span><input name="guestCount" type="number" min="1" max="20" value="1" required></label><label><span data-i18n="events">Events you plan to attend</span><input name="selectedEvents" type="text" data-i18n-placeholder="eventsPlaceholder" placeholder="Wedding Ceremony, Reception"></label></div>
+        <label><span data-i18n="message">Personal message</span><textarea name="message" rows="4"></textarea></label>
+        <button class="submit-button" type="submit"><span data-i18n="sendRsvp">Send RSVP</span></button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="overline" data-i18n="contactOverline">With love &amp; gratitude</p>
+      <h2 data-i18n="closing">Your presence, love, and blessings mean the world to us.</h2>
+      <p data-i18n="signature">With love,<br><strong>Roshan &amp; Damayanti</strong></p>
+      <div class="family-details" id="contactDetails">
+        <h3 data-i18n="familyName">Groom's Family</h3>
+        <div data-language="ne">
+          <p><strong>बुबा:</strong> शंकर नाथ &nbsp; <strong>आमा:</strong> पार्वती नाथ &nbsp; <strong>जेठा दाइ:</strong> हर्कुश नाथ</p>
+          <p><strong>काका–काकी:</strong> महेश नाथ–गोमती नाथ, वीरेन्द्र नाथ–कमला नाथ</p>
+          <p><strong>फुपू तथा भिनाजुहरू:</strong> रूपा गिरी–ललित गिरी, नीलम नाथ–हरेन्द्र नाथ, करिना नाथ–सुनील नाथ</p>
+          <p><strong>सहयोगी दाजुभाइ तथा दिदीबहिनी:</strong> नवीन गिरी, रवि गिरी, नवीन नाथ, करिश्मा नाथ, दीपा नाथ, रागिव नाथ, मीनाक्षी नाथ, मयंक नाथ, इशु नाथ, यास्मिन नाथ</p>
+        </div>
+        <div data-language="en">
+          <p><strong>Father:</strong> Shankar Nath &nbsp; <strong>Mother:</strong> Parvati Nath &nbsp; <strong>Elder brother:</strong> Harkush Nath</p>
+          <p><strong>Uncles and aunts:</strong> Mahesh Nath–Gomati Nath, Birendra Nath–Kamla Nath</p>
+          <p><strong>Paternal aunts and their husbands:</strong> Rupa Giri–Lalit Giri, Neelam Nath–Harendra Nath, Karina Nath–Sunil Nath</p>
+          <p><strong>Supporting brothers and sisters:</strong> Navin Giri, Ravi Giri, Nabin Nath, Karishma Nath, Deepa Nath, Ragiv Nath, Minakshi Nath, Mayank Nath, Ishu Nath, Yashmin Nath</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Roshan &amp; Damayanti</p></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Previous image">‹</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="lightbox-next" type="button" aria-label="Next image">›</button>
+  </div>
+  <script src="wedding.js"></script>
+</body>
+</html>
